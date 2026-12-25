@@ -1,0 +1,241 @@
+product_id,Product Name,Product Class
+1,Topipizole,MOOD STABILIZERS
+2,Choriotrisin,ANTIBIOTICS
+3,Acantaine,ANTIBIOTICS
+4,Lioletine Refliruvax,ANALGESICS
+5,Oxymotroban Fexoformin,ANALGESICS
+6,Pazofenac,MOOD STABILIZERS
+7,Symbitrim,ANALGESICS
+8,Morphizolid Tianalin,MOOD STABILIZERS
+9,Lovapur,MOOD STABILIZERS
+10,Ampysin,ANALGESICS
+11,Trazobalamin,MOOD STABILIZERS
+12,Atrabicin Alkerotec,ANTISEPTICS
+13,Exotropin Empizine,MOOD STABILIZERS
+14,Afinitasol,ANTIPIRETICS
+15,Amavirase,ANTIPIRETICS
+16,Neuropogen Empibax,ANALGESICS
+17,Tracdomide,ANTIPIRETICS
+18,Novakyn Tracprox,ANTISEPTICS
+19,Paronium Atracustone,ANALGESICS
+20,Dantocept Ferurenone,ANTISEPTICS
+21,Aciprex,ANTIPIRETICS
+22,Diaxolol,ANTISEPTICS
+23,Saprodeine Zanprosyn,ANTIBIOTICS
+24,Magnemunex,ANTISEPTICS
+25,Pitodomide,ANTIMALARIAL
+26,Malaxolol Aeroprosyn,ANTISEPTICS
+27,Tetratanyl,ANTIMALARIAL
+28,Spiroderall,MOOD STABILIZERS
+29,Formolovir Amanferon,ANALGESICS
+30,Panpion,ANTISEPTICS
+31,Dorzovorin Pentadarone,ANTIMALARIAL
+32,Comzyme,ANTIBIOTICS
+33,Aldevac,ANALGESICS
+34,Invisteride Diclomycin,MOOD STABILIZERS
+35,Ergomethate,MOOD STABILIZERS
+36,Theopril,ANTIPIRETICS
+37,Ketastadil,ANALGESICS
+38,Methiclotide,ANTIBIOTICS
+39,Propratecan,ANTIMALARIAL
+40,Lovavatol Azelavarix,MOOD STABILIZERS
+41,Symbiroban,ANTIBIOTICS
+42,Afaxacin,ANALGESICS
+43,Testant,MOOD STABILIZERS
+44,Temasone Thiobucil,ANTIMALARIAL
+45,Propralamide Dexlanzolam,MOOD STABILIZERS
+46,Abobozolid,ANTIMALARIAL
+47,Choriogestrel,ANTISEPTICS
+48,Factofribrate,MOOD STABILIZERS
+49,Sanctumine,ANTIMALARIAL
+50,Epzipitant,ANALGESICS
+51,Relenstrel Exurabine,ANTIBIOTICS
+52,Kiovax Tercorolac,ANALGESICS
+53,Biotasol Siloderm,ANTISEPTICS
+54,Cogxone Levanide,ANTIMALARIAL
+55,Finanel,ANTIMALARIAL
+56,Enzastryl,ANTISEPTICS
+57,Palodizem,MOOD STABILIZERS
+58,Penitrana,ANALGESICS
+59,Alemtuvatol Megalinum,ANALGESICS
+60,Pentastrin,ANTIBIOTICS
+61,Ultrimax Ultriset,ANTISEPTICS
+62,Benzoprox,ANTISEPTICS
+63,Alimmethate Insudase,ANALGESICS
+64,Acelimus,ANALGESICS
+65,Argalazine Abostryl,ANTIPIRETICS
+66,Zithrotrol,ANTISEPTICS
+67,Lansostral Acgestin,ANTISEPTICS
+68,Amamadin,ANTIMALARIAL
+69,Travosoline Capolac,ANTIPIRETICS
+70,Adalatamine,ANTISEPTICS
+71,Androporin,ANTISEPTICS
+72,Fosinofen,ANTIPIRETICS
+73,Zonixamine Immulinum,ANALGESICS
+74,Diprotaine,ANTISEPTICS
+75,Veratorol Ciclovatol,MOOD STABILIZERS
+76,Trazozaprine,MOOD STABILIZERS
+77,Ciclonazol,ANTISEPTICS
+78,Symdocet,ANTIPIRETICS
+79,Pulmogen Alitora,ANTISEPTICS
+80,Amphesirox,ANTISEPTICS
+81,Sucprine Specbalamin,ANTISEPTICS
+82,Clinolan Pitoletra,MOOD STABILIZERS
+83,Insozyme,ANTISEPTICS
+84,Ganineva Agenium,ANTISEPTICS
+85,Kinenadryl,ANTIPIRETICS
+86,Lansopril Acribax,ANTIPIRETICS
+87,Solasteride,MOOD STABILIZERS
+88,Malavirine Alimdine,MOOD STABILIZERS
+89,Adtiza Gammaluble,ANTIBIOTICS
+90,Diazemid Felcept,ANALGESICS
+91,Xenaderal,MOOD STABILIZERS
+92,Algluconium Dorzofoxin,ANTIBIOTICS
+93,Nevanide Actozide,ANTIBIOTICS
+94,Sumanazole,ANALGESICS
+95,Ranediol,ANTIBIOTICS
+96,Clindaracil,ANALGESICS
+97,Ampinonide,ANTIMALARIAL
+98,Magneprex,ANTIMALARIAL
+99,Kinerinex,ANTISEPTICS
+100,Abranatal Lysoprosate,ANTISEPTICS
+101,Adriafinil Ehtymara,ANTISEPTICS
+102,Zarostral,ANTIPIRETICS
+103,Antaparin Varizyme,MOOD STABILIZERS
+104,Adriacaine,MOOD STABILIZERS
+105,Lacoplex Hyaluvance,MOOD STABILIZERS
+106,Ionclotide,ANALGESICS
+107,Bexridol,ANTIPIRETICS
+108,Proderal,ANTISEPTICS
+109,Imiformin Transmunex,ANTIBIOTICS
+110,Hepavice,MOOD STABILIZERS
+111,Thionide,ANALGESICS
+112,Requimadin,ANTIMALARIAL
+113,Amcibax Amcikeran,ANALGESICS
+114,Factolamide,ANTISEPTICS
+115,Duraprazole Agalsixolol,ANTISEPTICS
+116,Effidomide Evofribrate,ANTISEPTICS
+117,Decidenu Galantrigine,ANTIPIRETICS
+118,Alpradipine,ANALGESICS
+119,Alglutriptan,ANALGESICS
+120,Stelazolid,ANTIMALARIAL
+121,Ceretosine,ANTISEPTICS
+122,Alisteride Pemidizem,ANTISEPTICS
+123,Antilamin Clinbital,ANTIBIOTICS
+124,Tacrodomide,ANTIPIRETICS
+125,Interzide,ANTIMALARIAL
+126,Rebedase Aplencor,MOOD STABILIZERS
+127,Menogine,ANTISEPTICS
+128,Interfeferon Aspipex,ANTISEPTICS
+129,Effigine Propraprex,ANTIMALARIAL
+130,Travoloride,ANTISEPTICS
+131,Eproline,ANTIBIOTICS
+132,Primatate Univatol,MOOD STABILIZERS
+133,Fentatrol Rapatelase,ANTIBIOTICS
+134,Metapatch,ANTIPIRETICS
+135,Adrecetam Barazoxane,ANTIMALARIAL
+136,Symbisine Prednimadin,MOOD STABILIZERS
+137,Tiaracil,ANTIPIRETICS
+138,Ceftatana Serolamide,ANTIPIRETICS
+139,Diprolimus,ANTISEPTICS
+140,Aclonuma,ANTIMALARIAL
+141,Claricriptine Adaferol,ANTIBIOTICS
+142,Dantolac Pazocor,ANALGESICS
+143,Topifribrate,ANALGESICS
+144,Halciramine,ANTIMALARIAL
+145,Pulmofine,ANTIBIOTICS
+146,Afretosine,MOOD STABILIZERS
+147,Lactubucil,ANTIPIRETICS
+148,Aprerase,ANTIPIRETICS
+149,Acubulin,ANTIPIRETICS
+150,Doxivorin,ANTIMALARIAL
+151,Ribabyclor,ANTISEPTICS
+152,Aggretisol,ANTIMALARIAL
+153,Proprabax,ANALGESICS
+154,Zonitonin,ANTISEPTICS
+155,Cephovelam,MOOD STABILIZERS
+156,Aquamycin Lacoran,ANALGESICS
+157,Asparathasone Unipan,ANTIBIOTICS
+158,Halcifergen Nevazone,ANTIMALARIAL
+159,Zynosine,ANTIMALARIAL
+160,Victomine,ANTIMALARIAL
+161,Araxetine,ANTIBIOTICS
+162,Feruprazole,MOOD STABILIZERS
+163,Quiniprosyn,ANTISEPTICS
+164,Aggrakine,ANTISEPTICS
+165,Afluferon Entrarenone,ANTIMALARIAL
+166,Megenorphine,ANTIMALARIAL
+167,Allomenda,ANTIPIRETICS
+168,Zyvance,ANALGESICS
+169,Angioparin Brimosumab,MOOD STABILIZERS
+170,Imiderm Vibranovate,ANTIPIRETICS
+171,Atomorelin,ANALGESICS
+172,Fentalac,ANTIPIRETICS
+173,Microroban Afatigomar,ANTIMALARIAL
+174,Tetalamide,ANTIBIOTICS
+175,Lovephilus,ANALGESICS
+176,Ibrulinum,ANTIPIRETICS
+177,Immurenol Temarate,ANTIPIRETICS
+178,Dexmebital Acanplan,ANALGESICS
+179,Interfedox Pilobamol,ANTISEPTICS
+180,Docstryl Rivacin,ANTISEPTICS
+181,Alarudin Azarolac,MOOD STABILIZERS
+182,Alpharolac,ANTIPIRETICS
+183,Presetron,MOOD STABILIZERS
+184,Apronazol,ANTIBIOTICS
+185,Raparidol,MOOD STABILIZERS
+186,Dexmeprazole Transnuvia,MOOD STABILIZERS
+187,Acycpex,MOOD STABILIZERS
+188,Flutacerol,ANALGESICS
+189,Cortirodine Alimcline,ANTIPIRETICS
+190,Syntheruvax Proracin,ANTIMALARIAL
+191,Victomax,ANALGESICS
+192,Abilovir Aprotasol,ANTIPIRETICS
+193,Arivac,ANTIMALARIAL
+194,Albudazole Erobloc,ANTISEPTICS
+195,Rositroban,MOOD STABILIZERS
+196,Betanem,ANALGESICS
+197,Liomulin,MOOD STABILIZERS
+198,Cyclovital,ANTIMALARIAL
+199,Relenvice,ANTIMALARIAL
+200,Abtasol,ANTISEPTICS
+201,Lovepion,ANTISEPTICS
+202,Ibruferon,ANTISEPTICS
+203,Hydroxyprosyn,ANTIBIOTICS
+204,Primapion,ANTIBIOTICS
+205,Ketamara Evogel,ANTIPIRETICS
+206,Hemavate Spirolinum,MOOD STABILIZERS
+207,Exexone,MOOD STABILIZERS
+208,Darlofen,ANTIPIRETICS
+209,Robapril,ANTIPIRETICS
+210,Quixitriptan Alanesin,ANTISEPTICS
+211,Thalilamide,ANTIBIOTICS
+212,Tesnorphine Silotamine,ANTIBIOTICS
+213,Sodinel Olofribrate,ANTIMALARIAL
+214,Sevotrana Tiafoxin,ANALGESICS
+215,Amlominphen Dexanovate,ANALGESICS
+216,Belavarix Benzabicin,ANTIBIOTICS
+217,Acycnafine Microvate,MOOD STABILIZERS
+218,Cricane Acamsumab,ANTISEPTICS
+219,Sevoderm,ANTIPIRETICS
+220,Abatatriptan,ANTIBIOTICS
+221,Adideine,MOOD STABILIZERS
+222,Topitaine,MOOD STABILIZERS
+223,Claripenem,ANTIBIOTICS
+224,Xenaminphen,ANTIMALARIAL
+225,Dasagestin,ANALGESICS
+226,Pulmodiol Adalaxime,ANALGESICS
+227,Albuterenone,ANTIMALARIAL
+228,Apromin,ANTISEPTICS
+229,Clinicilin Pentozone,ANTIMALARIAL
+230,Secrelazine Insonamic,ANTIPIRETICS
+231,Aspinavir Silovance,ANTIBIOTICS
+232,Interfestar,ANTIBIOTICS
+233,Nisorase,ANTIBIOTICS
+234,Dexacilin Triline,ANALGESICS
+235,Vibratosine Alemtrace,ANTIBIOTICS
+236,Agalsiline,MOOD STABILIZERS
+237,Cordamectin Actolamin,ANTIPIRETICS
+238,Cephozumab Synmethate,ANTIBIOTICS
+239,Kinovatol,ANALGESICS
+240,Brimorix Amonine,ANTIBIOTICS

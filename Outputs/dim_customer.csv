@@ -1,0 +1,752 @@
+customer_id,customer_name,Channel,sub_channel
+1,"Zieme, Doyle and Kunze",HOSPITAL,PRIVATE
+2,Steuber Ltd Pharmacy,HOSPITAL,PRIVATE
+3,Zemlak-Witting,PHARMACY,RETAIL
+4,Feest PLC,PHARMACY,RETAIL
+5,Kozey-Schroeder Pharma Plc,PHARMACY,RETAIL
+6,Prohaska-Kuhic Pharmacy,PHARMACY,INSTITUTION
+7,Dach PLC,HOSPITAL,PRIVATE
+8,"Kshlerin, Ryan and Leuschke Pharm",HOSPITAL,PRIVATE
+9,Medhurst-Beer Pharmaceutical Limited,PHARMACY,INSTITUTION
+10,"Beahan, Littel and Ondricka Pharma Plc",HOSPITAL,GOVERNMENT
+11,Barton Ltd Pharma Plc,HOSPITAL,PRIVATE
+12,Ondricka Ltd,PHARMACY,INSTITUTION
+13,"Daniel, Baumbach and Nitzsche",HOSPITAL,PRIVATE
+14,Gulgowski-Vandervort Pharma Plc,PHARMACY,INSTITUTION
+15,"Roob, Ernser and Kub Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+16,Waelchi LLC Pharm,PHARMACY,RETAIL
+17,Keeling LLC Pharmacy,PHARMACY,RETAIL
+18,Raynor-Graham Pharma Plc,PHARMACY,INSTITUTION
+19,"Sanford, Franecki and Greenholt Pharmaceutical Ltd",PHARMACY,INSTITUTION
+20,Fahey-Flatley Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+21,Marquardt PLC,HOSPITAL,GOVERNMENT
+22,Hermiston and Sons Pharma Plc,PHARMACY,INSTITUTION
+23,Denesik-Hintz Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+24,Dach PLC Pharm,PHARMACY,INSTITUTION
+25,Schulist-Zulauf,PHARMACY,INSTITUTION
+26,Monahan Ltd,HOSPITAL,GOVERNMENT
+27,Sauer and Sons,PHARMACY,RETAIL
+28,Runte-Marquardt Pharmaceutical Ltd,HOSPITAL,PRIVATE
+29,Trantow LLC Pharm,PHARMACY,INSTITUTION
+30,Marquardt-Ryan Pharm,HOSPITAL,GOVERNMENT
+31,Hansen Group Pharmacy,HOSPITAL,GOVERNMENT
+32,"Blick, Pacocha and Schowalter",PHARMACY,RETAIL
+33,"Steuber, Skiles and Kilback Pharma Plc",PHARMACY,RETAIL
+34,Leuschke PLC Pharmacy,PHARMACY,RETAIL
+35,Miller-Satterfield Pharma Plc,HOSPITAL,PRIVATE
+36,Bashirian-Kassulke Pharma Plc,HOSPITAL,PRIVATE
+37,Funk PLC Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+38,Wolff Group Pharm,HOSPITAL,GOVERNMENT
+39,Spencer-Jerde Pharmacy,PHARMACY,INSTITUTION
+40,"Denesik, Walter and Beatty Pharma Plc",PHARMACY,INSTITUTION
+41,Breitenberg-Kuhn Pharmacy,HOSPITAL,PRIVATE
+42,"McClure, Zemlak and Dibbert Pharma Plc",PHARMACY,RETAIL
+43,Moore PLC Pharmaceutical Ltd,PHARMACY,RETAIL
+44,Torp-Fisher Pharma Plc,HOSPITAL,GOVERNMENT
+45,Botsford and Sons Pharmaceutical Ltd,PHARMACY,INSTITUTION
+46,Block-Romaguera Pharmaceutical Limited,HOSPITAL,PRIVATE
+47,"Hahn, Rutherford and Gislason Pharmaceutical Limited",HOSPITAL,PRIVATE
+48,D'Amore and Sons,HOSPITAL,PRIVATE
+49,Koss Ltd Pharmaceutical Limited,HOSPITAL,PRIVATE
+50,Fadel-West,PHARMACY,INSTITUTION
+51,Lindgren-Simonis Pharm,PHARMACY,RETAIL
+52,"Johns, Mueller and Nitzsche",HOSPITAL,GOVERNMENT
+53,"Will, McGlynn and Fritsch Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+54,VonRueden-Adams Pharmaceutical Limited,PHARMACY,INSTITUTION
+55,"Parisian, Hagenes and Skiles Pharmacy",HOSPITAL,GOVERNMENT
+56,"Paucek, Keeling and Bruen Pharma Plc",HOSPITAL,GOVERNMENT
+57,Quigley-Heathcote Pharm,HOSPITAL,PRIVATE
+58,Jast-Cruickshank Pharmacy,HOSPITAL,GOVERNMENT
+59,Block-Romaguera Pharmacy,HOSPITAL,PRIVATE
+60,Crona Group Pharma Plc,PHARMACY,INSTITUTION
+61,Mills Inc Pharma Plc,HOSPITAL,PRIVATE
+62,Herman-Koss Pharm,HOSPITAL,PRIVATE
+63,Kris LLC Pharmaceutical Ltd,HOSPITAL,PRIVATE
+64,"Spinka, Schowalter and Conn Pharmaceutical Limited",PHARMACY,INSTITUTION
+65,Kling Inc Pharmaceutical Ltd,PHARMACY,INSTITUTION
+66,"Koch, Borer and Hagenes Pharm",HOSPITAL,PRIVATE
+67,Leffler-Russel Pharmaceutical Limited,PHARMACY,INSTITUTION
+68,Kihn Group Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+69,"Fritsch, Hodkiewicz and Sipes Pharmacy",PHARMACY,RETAIL
+70,Corkery-Kovacek Pharm,HOSPITAL,PRIVATE
+71,"Bernier, Murphy and Rau Pharmaceutical Ltd",PHARMACY,INSTITUTION
+72,Roob PLC Pharmaceutical Limited,PHARMACY,RETAIL
+73,"Gleichner, Bahringer and Morar Pharma Plc",HOSPITAL,PRIVATE
+74,Senger-Kirlin Pharmaceutical Ltd,HOSPITAL,PRIVATE
+75,Erdman PLC Pharmacy,PHARMACY,INSTITUTION
+76,Hane Ltd,HOSPITAL,GOVERNMENT
+77,Yundt-Crona Pharmaceutical Ltd,HOSPITAL,PRIVATE
+78,"Harris, Daugherty and Okuneva Pharm",HOSPITAL,GOVERNMENT
+79,Okuneva-Corkery,HOSPITAL,GOVERNMENT
+80,Ward Group Pharm,HOSPITAL,PRIVATE
+81,Gottlieb-Cruickshank Pharma Plc,HOSPITAL,PRIVATE
+82,"Haag, Bradtke and Terry",PHARMACY,INSTITUTION
+83,Buckridge-Strosin Pharma Plc,HOSPITAL,PRIVATE
+84,"Kilback, Beer and Batz",PHARMACY,INSTITUTION
+85,Homenick-Larson,PHARMACY,INSTITUTION
+86,"Kirlin, Hamill and Dickinson Pharmaceutical Limited",HOSPITAL,PRIVATE
+87,"Zieme, Doyle and Kunze Pharm",PHARMACY,RETAIL
+88,"Steuber, Skiles and Kilback Pharmaceutical Limited",PHARMACY,RETAIL
+89,Botsford and Sons Pharma Plc,HOSPITAL,GOVERNMENT
+90,"Schowalter, Runolfsson and VonRueden Pharmaceutical Limited",HOSPITAL,PRIVATE
+91,"Hansen, Fadel and Schroeder Pharm",PHARMACY,RETAIL
+92,Gleason PLC Pharmaceutical Limited,PHARMACY,RETAIL
+93,Durgan-Rice Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+94,Medhurst-Beer,HOSPITAL,PRIVATE
+95,Daugherty-Rempel Pharm,HOSPITAL,PRIVATE
+96,Rosenbaum-Tromp Pharmacy,HOSPITAL,PRIVATE
+97,Marquardt-Ryan Pharma Plc,PHARMACY,INSTITUTION
+98,Barton Ltd Pharmaceutical Limited,PHARMACY,RETAIL
+99,Will and Sons Pharma Plc,PHARMACY,RETAIL
+100,Kutch-Marks Pharma Plc,HOSPITAL,GOVERNMENT
+101,Cremin-Zemlak Pharma Plc,PHARMACY,INSTITUTION
+102,Jakubowski Inc Pharmaceutical Limited,PHARMACY,RETAIL
+103,Hermiston and Sons Pharmacy,PHARMACY,INSTITUTION
+104,Schaden-Hirthe Pharmaceutical Ltd,PHARMACY,INSTITUTION
+105,Mraz Group Pharmacy,HOSPITAL,PRIVATE
+106,Nader-Gaylord Pharmaceutical Ltd,PHARMACY,RETAIL
+107,Heidenreich Group Pharmaceutical Ltd,PHARMACY,INSTITUTION
+108,Mante-Grady Pharm,PHARMACY,INSTITUTION
+109,Feest-Kshlerin Pharmaceutical Ltd,PHARMACY,INSTITUTION
+110,Abernathy Group Pharmacy,PHARMACY,RETAIL
+111,Upton PLC Pharmaceutical Limited,PHARMACY,RETAIL
+112,Hayes-Kilback Pharmaceutical Limited,PHARMACY,RETAIL
+113,Runolfsson-Powlowski Pharmaceutical Limited,PHARMACY,INSTITUTION
+114,Veum and Sons Pharmaceutical Ltd,PHARMACY,INSTITUTION
+115,"Leuschke, Waters and Schowalter Pharmaceutical Ltd",PHARMACY,INSTITUTION
+116,Kuhic LLC Pharmaceutical Limited,PHARMACY,INSTITUTION
+117,"Hirthe, Williamson and Macejkovic Pharma Plc",HOSPITAL,GOVERNMENT
+118,Emard-O'Connell Pharmacy,PHARMACY,RETAIL
+119,Wolff Group Pharmaceutical Ltd,HOSPITAL,PRIVATE
+120,Zemlak Group Pharm,HOSPITAL,PRIVATE
+121,"Grimes, Jacobs and Durgan Pharma Plc",HOSPITAL,GOVERNMENT
+122,Schaefer Group Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+123,Graham and Sons Pharma Plc,PHARMACY,INSTITUTION
+124,Mraz Group Pharmaceutical Limited,PHARMACY,RETAIL
+125,Senger-Kirlin Pharmacy,HOSPITAL,GOVERNMENT
+126,Carter-Conn Pharma Plc,HOSPITAL,PRIVATE
+127,Emard-O'Connell Pharmaceutical Ltd,PHARMACY,RETAIL
+128,Leffler-Russel Pharm,HOSPITAL,PRIVATE
+129,"Heathcote, Grant and Witting Pharm",PHARMACY,INSTITUTION
+130,Schulist LLC Pharmaceutical Limited,PHARMACY,INSTITUTION
+131,Nader-Gaylord Pharmaceutical Limited,HOSPITAL,PRIVATE
+132,Boyer and Sons Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+133,Pfeffer-Kirlin Pharmaceutical Limited,HOSPITAL,PRIVATE
+134,Heller-Abernathy,HOSPITAL,PRIVATE
+135,Rowe PLC Pharmaceutical Ltd,PHARMACY,INSTITUTION
+136,Rutherford and Sons,PHARMACY,RETAIL
+137,McCullough LLC Pharma Plc,PHARMACY,RETAIL
+138,Lockman Ltd,PHARMACY,INSTITUTION
+139,"Grimes, Jacobs and Durgan Pharm",HOSPITAL,PRIVATE
+140,Rogahn-Klein Pharmacy,HOSPITAL,PRIVATE
+141,"Balistreri, Torp and Gulgowski Pharmacy",HOSPITAL,PRIVATE
+142,Will and Sons Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+143,Osinski-Collins Pharmaceutical Ltd,PHARMACY,INSTITUTION
+144,"Parisian, Hagenes and Skiles Pharma Plc",PHARMACY,RETAIL
+145,Buckridge Inc Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+146,"Schmitt, Berge and Haley Pharma Plc",HOSPITAL,PRIVATE
+147,Barrows Inc Pharmacy,HOSPITAL,PRIVATE
+148,West Group Pharma Plc,PHARMACY,RETAIL
+149,"Crist, Wisoky and Nolan Pharmaceutical Ltd",PHARMACY,RETAIL
+150,Balistreri-Watsica Pharma Plc,PHARMACY,INSTITUTION
+151,Ondricka-Waters Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+152,Rogahn-Klein Pharma Plc,PHARMACY,INSTITUTION
+153,"Kshlerin, Ryan and Leuschke Pharma Plc",HOSPITAL,GOVERNMENT
+154,Gerlach LLC Pharma Plc,HOSPITAL,PRIVATE
+155,"Cormier, Dietrich and Zulauf Pharma Plc",HOSPITAL,GOVERNMENT
+156,"Barrows, Zboncak and Reichert Pharma Plc",PHARMACY,INSTITUTION
+157,Schaefer-Rolfson Pharma Plc,PHARMACY,RETAIL
+158,"Hansen, Fadel and Schroeder Pharmaceutical Ltd",PHARMACY,RETAIL
+159,"Funk, Ratke and Heaney Pharmacy",HOSPITAL,GOVERNMENT
+160,"Towne, Cummerata and Blanda Pharmaceutical Limited",HOSPITAL,PRIVATE
+161,Franecki Inc Pharmacy,PHARMACY,INSTITUTION
+162,Torp-Fisher,PHARMACY,INSTITUTION
+163,Crona PLC Pharma Plc,HOSPITAL,PRIVATE
+164,Steuber Ltd Pharm,HOSPITAL,GOVERNMENT
+165,Kreiger Inc Pharma Plc,HOSPITAL,PRIVATE
+166,"Nitzsche, Effertz and Maggio Pharmacy",HOSPITAL,PRIVATE
+167,Walsh-Brown Pharmacy,PHARMACY,RETAIL
+168,"Lebsack, Yost and Heller Pharmaceutical Limited",PHARMACY,INSTITUTION
+169,"Schowalter, Runolfsson and VonRueden Pharmaceutical Ltd",PHARMACY,RETAIL
+170,"Harris, Daugherty and Okuneva Pharma Plc",PHARMACY,RETAIL
+171,"Beahan, Littel and Ondricka Pharmacy",PHARMACY,INSTITUTION
+172,Zemlak Group Pharmaceutical Limited,HOSPITAL,PRIVATE
+173,Veum-Kerluke Pharmacy,PHARMACY,RETAIL
+174,"Bogan, Jacobs and Kris Pharmacy",PHARMACY,INSTITUTION
+175,Doyle-Tillman Pharmaceutical Ltd,HOSPITAL,PRIVATE
+176,Schulist-Zulauf Pharmaceutical Ltd,PHARMACY,RETAIL
+177,"Kertzmann, Quitzon and Harris Pharma Plc",HOSPITAL,GOVERNMENT
+178,Ondricka Ltd Pharmacy,HOSPITAL,GOVERNMENT
+179,Rohan and Sons Pharma Plc,PHARMACY,INSTITUTION
+180,Cassin PLC Pharmacy,HOSPITAL,PRIVATE
+181,Raynor-Graham Pharmaceutical Limited,PHARMACY,INSTITUTION
+182,Lesch PLC Pharmaceutical Ltd,PHARMACY,RETAIL
+183,Koss-Beier,PHARMACY,RETAIL
+184,Bosco-Marquardt Pharm,HOSPITAL,PRIVATE
+185,"Johnson, Friesen and Torphy Pharma Plc",HOSPITAL,GOVERNMENT
+186,Koch-Osinski Pharm,HOSPITAL,GOVERNMENT
+187,"Rodriguez, Stokes and Dickens Pharma Plc",HOSPITAL,GOVERNMENT
+188,"Hahn, Rutherford and Gislason Pharmacy",PHARMACY,RETAIL
+189,Abernathy Group,HOSPITAL,GOVERNMENT
+190,"Steuber, Hills and Botsford Pharma Plc",PHARMACY,INSTITUTION
+191,Sipes and Sons Pharmaceutical Limited,PHARMACY,INSTITUTION
+192,Schaefer LLC Pharmacy,HOSPITAL,GOVERNMENT
+193,Zemlak-Witting Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+194,Funk and Sons Pharmaceutical Limited,PHARMACY,RETAIL
+195,Marquardt-Ryan Pharmaceutical Ltd,HOSPITAL,PRIVATE
+196,"Romaguera, Moen and Hagenes Pharmaceutical Limited",HOSPITAL,PRIVATE
+197,Hartmann-Wolf,HOSPITAL,GOVERNMENT
+198,Schmitt LLC Pharm,PHARMACY,RETAIL
+199,"Buckridge, Dach and Carroll Pharmaceutical Limited",HOSPITAL,PRIVATE
+200,"Yundt, Leuschke and Ward Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+201,"Gerhold, Mills and Effertz Pharm",PHARMACY,INSTITUTION
+202,Prohaska-Kuhic Pharma Plc,HOSPITAL,GOVERNMENT
+203,Rohan Inc,PHARMACY,INSTITUTION
+204,Welch-Langworth,PHARMACY,RETAIL
+205,"Reinger, Kihn and Goyette Pharma Plc",PHARMACY,RETAIL
+206,"Wintheiser, Breitenberg and Gottlieb Pharmaceutical Limited",PHARMACY,RETAIL
+207,Welch-Langworth Pharm,HOSPITAL,PRIVATE
+208,"Brakus, Rempel and Harber Pharma Plc",PHARMACY,INSTITUTION
+209,Zemlak-Witting Pharmacy,PHARMACY,INSTITUTION
+210,Funk PLC Pharm,PHARMACY,INSTITUTION
+211,Powlowski-Buckridge Pharma Plc,HOSPITAL,PRIVATE
+212,Turner Ltd Pharmacy,PHARMACY,RETAIL
+213,"Runolfsson, Swaniawski and Jaskolski Pharmacy",HOSPITAL,PRIVATE
+214,Hermiston and Sons Pharmaceutical Ltd,PHARMACY,RETAIL
+215,"Beer, Kohler and Beatty Pharmaceutical Ltd",PHARMACY,RETAIL
+216,Ward Group Pharma Plc,PHARMACY,RETAIL
+217,Bartoletti-Altenwerth,HOSPITAL,GOVERNMENT
+218,Gerlach LLC Pharmacy,PHARMACY,RETAIL
+219,Buckridge-Strosin Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+220,Ward Group Pharmaceutical Limited,PHARMACY,INSTITUTION
+221,Kutch-Marks Pharm,HOSPITAL,PRIVATE
+222,Pfeffer-Hodkiewicz Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+223,Raynor-Graham,PHARMACY,RETAIL
+224,"Cormier, Dietrich and Zulauf Pharmacy",PHARMACY,INSTITUTION
+225,Bashirian Group,PHARMACY,INSTITUTION
+226,Schimmel-Waelchi Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+227,Watsica-Kovacek Pharmacy,PHARMACY,INSTITUTION
+228,"Kuphal, D'Amore and Bode Pharmaceutical Ltd",PHARMACY,RETAIL
+229,Rohan PLC Pharmacy,PHARMACY,INSTITUTION
+230,Lockman-Welch Pharm,HOSPITAL,GOVERNMENT
+231,Collins-Schmidt Pharma Plc,PHARMACY,RETAIL
+232,"Nolan, DuBuque and Schultz Pharm",HOSPITAL,GOVERNMENT
+233,Barrows Inc,HOSPITAL,PRIVATE
+234,"Towne, Cummerata and Blanda Pharm",HOSPITAL,PRIVATE
+235,Kohler-Bednar Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+236,Turner Ltd,HOSPITAL,PRIVATE
+237,Hermiston LLC Pharmaceutical Limited,PHARMACY,RETAIL
+238,"Wiegand, Jast and Yost Pharma Plc",HOSPITAL,PRIVATE
+239,"Ondricka, Rosenbaum and Beahan Pharm",HOSPITAL,GOVERNMENT
+240,Lemke Ltd Pharm,HOSPITAL,PRIVATE
+241,"Schinner, Gaylord and Treutel Pharmacy",PHARMACY,RETAIL
+242,"Moen, Murazik and Smith",PHARMACY,RETAIL
+243,Walter Ltd,PHARMACY,INSTITUTION
+244,Jast-Cruickshank Pharma Plc,PHARMACY,RETAIL
+245,Nader-Borer Pharma Plc,PHARMACY,RETAIL
+246,"Hills, Stroman and Ernser Pharm",HOSPITAL,PRIVATE
+247,"Schinner, Gaylord and Treutel Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+248,Graham and Sons Pharmacy,HOSPITAL,PRIVATE
+249,Stehr-Champlin Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+250,Mann-Waelchi Pharm,HOSPITAL,PRIVATE
+251,Haley PLC Pharmaceutical Limited,PHARMACY,RETAIL
+252,"Reinger, Kihn and Goyette Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+253,Denesik-Hintz Pharm,PHARMACY,RETAIL
+254,Leannon-West Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+255,Botsford PLC Pharmacy,PHARMACY,INSTITUTION
+256,Durgan-Rice Pharmacy,PHARMACY,INSTITUTION
+257,Welch-Orn Pharmacy,HOSPITAL,GOVERNMENT
+258,"Rosenbaum, Klein and Herzog",HOSPITAL,PRIVATE
+259,Trantow LLC Pharma Plc,PHARMACY,RETAIL
+260,"Casper, Hyatt and Jakubowski Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+261,"McClure, Zemlak and Dibbert Pharmaceutical Limited",HOSPITAL,PRIVATE
+262,Romaguera-Fay Pharmaceutical Limited,PHARMACY,RETAIL
+263,Emard-O'Connell Pharm,PHARMACY,RETAIL
+264,"Ondricka, Rosenbaum and Beahan",HOSPITAL,GOVERNMENT
+265,Osinski-Collins Pharma Plc,HOSPITAL,GOVERNMENT
+266,Parisian Ltd Pharm,PHARMACY,INSTITUTION
+267,Hill Ltd,PHARMACY,RETAIL
+268,Hayes-Kilback Pharmaceutical Ltd,PHARMACY,RETAIL
+269,Leannon-West Pharmacy,PHARMACY,RETAIL
+270,Gibson-Hill Pharma Plc,HOSPITAL,PRIVATE
+271,"Kub, Von and Herzog Pharmacy",HOSPITAL,PRIVATE
+272,Gerlach LLC,HOSPITAL,GOVERNMENT
+273,Welch-Orn,HOSPITAL,PRIVATE
+274,Skiles-McKenzie Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+275,Kuhic LLC Pharma Plc,PHARMACY,RETAIL
+276,Purdy Ltd Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+277,"Johnson, Friesen and Torphy Pharm",HOSPITAL,PRIVATE
+278,Balistreri-Watsica Pharmacy,PHARMACY,RETAIL
+279,Kling Inc,HOSPITAL,PRIVATE
+280,"Herman, Rice and Rippin",HOSPITAL,GOVERNMENT
+281,Mraz-Kutch Pharmacy,HOSPITAL,GOVERNMENT
+282,Kertzmann-Ward Pharma Plc,PHARMACY,INSTITUTION
+283,"Prohaska, Bogisich and Gutkowski Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+284,Fadel-West Pharmaceutical Ltd,PHARMACY,RETAIL
+285,Streich PLC Pharmaceutical Limited,PHARMACY,INSTITUTION
+286,Abernathy Group Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+287,"Nitzsche, Effertz and Maggio",HOSPITAL,PRIVATE
+288,"Upton, Abernathy and Goodwin Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+289,Vandervort LLC Pharma Plc,PHARMACY,INSTITUTION
+290,Kris LLC Pharmacy,HOSPITAL,PRIVATE
+291,"Greenholt, Donnelly and O'Reilly Pharmaceutical Limited",PHARMACY,RETAIL
+292,Legros-Runte Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+293,Schuppe Inc Pharm,PHARMACY,INSTITUTION
+294,Barrows Inc Pharmaceutical Limited,PHARMACY,RETAIL
+295,"Effertz, Heaney and Tillman Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+296,Sauer and Sons Pharmaceutical Limited,PHARMACY,RETAIL
+297,"Erdman, Senger and Oberbrunner Pharm",PHARMACY,RETAIL
+298,Rohan PLC Pharmaceutical Limited,PHARMACY,RETAIL
+299,"Kilback, Beer and Batz Pharma Plc",PHARMACY,RETAIL
+300,Schulist-Zulauf Pharm,HOSPITAL,PRIVATE
+301,"Corkery, Trantow and Ferry Pharma Plc",PHARMACY,INSTITUTION
+302,"Haag, Bradtke and Terry Pharmacy",HOSPITAL,GOVERNMENT
+303,Osinski-Botsford Pharm,PHARMACY,RETAIL
+304,Waelchi LLC Pharmacy,HOSPITAL,GOVERNMENT
+305,Feest-Roob Pharmaceutical Ltd,PHARMACY,INSTITUTION
+306,"Reynolds, Jast and Mante Pharma Plc",PHARMACY,INSTITUTION
+307,Kunze PLC Pharm,HOSPITAL,PRIVATE
+308,Pfannerstill Group Pharmaceutical Ltd,PHARMACY,RETAIL
+309,Lesch PLC Pharmacy,HOSPITAL,PRIVATE
+310,Buckridge-Davis,HOSPITAL,PRIVATE
+311,Lockman-Welch Pharmaceutical Limited,PHARMACY,RETAIL
+312,Hermiston LLC,PHARMACY,INSTITUTION
+313,D'Amore and Sons Pharm,PHARMACY,RETAIL
+314,Kozey Ltd Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+315,Bayer LLC Pharmaceutical Ltd,HOSPITAL,PRIVATE
+316,Lockman-Welch,HOSPITAL,GOVERNMENT
+317,"Buckridge, Hand and Hyatt Pharma Plc",PHARMACY,INSTITUTION
+318,Reilly Ltd Pharma Plc,HOSPITAL,PRIVATE
+319,Hansen Group Pharm,HOSPITAL,PRIVATE
+320,Skiles-McKenzie Pharmacy,HOSPITAL,GOVERNMENT
+321,"Barrows, Zboncak and Reichert Pharm",PHARMACY,INSTITUTION
+322,Balistreri Group Pharmaceutical Ltd,PHARMACY,INSTITUTION
+323,"Effertz, Heaney and Tillman Pharma Plc",HOSPITAL,GOVERNMENT
+324,Ritchie-Rodriguez Pharm,PHARMACY,RETAIL
+325,"Herman, Rice and Rippin Pharmaceutical Limited",PHARMACY,INSTITUTION
+326,"Effertz, Heaney and Tillman Pharm",HOSPITAL,GOVERNMENT
+327,Daugherty-Rempel Pharma Plc,HOSPITAL,GOVERNMENT
+328,"Roob, Ernser and Kub Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+329,Fritsch-Hauck Pharma Plc,HOSPITAL,GOVERNMENT
+330,Roob PLC,PHARMACY,INSTITUTION
+331,Beier PLC Pharmacy,HOSPITAL,PRIVATE
+332,Reilly Ltd,PHARMACY,RETAIL
+333,"Paucek, Keeling and Bruen Pharm",PHARMACY,INSTITUTION
+334,Stanton-Cole,HOSPITAL,PRIVATE
+335,Schaefer-Rolfson,HOSPITAL,PRIVATE
+336,West Group Pharmacy,HOSPITAL,GOVERNMENT
+337,Kozey-Schroeder,HOSPITAL,PRIVATE
+338,"Koch, Borer and Hagenes",HOSPITAL,PRIVATE
+339,"Watsica, Larson and Labadie Pharma Plc",HOSPITAL,PRIVATE
+340,"Wunsch, Mills and Walter",PHARMACY,INSTITUTION
+341,Friesen Group,PHARMACY,RETAIL
+342,Crist Inc,HOSPITAL,PRIVATE
+343,Reilly Ltd Pharmacy,HOSPITAL,PRIVATE
+344,"Sanford, Franecki and Greenholt",PHARMACY,INSTITUTION
+345,"Roob, Ernser and Kub Pharmacy",PHARMACY,RETAIL
+346,Mraz-Kutch Pharm,PHARMACY,RETAIL
+347,"Bernier, Murphy and Rau Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+348,Fadel-West Pharmacy,HOSPITAL,GOVERNMENT
+349,"Lebsack, Yost and Heller Pharma Plc",PHARMACY,RETAIL
+350,Nader-Gaylord Pharmacy,HOSPITAL,PRIVATE
+351,McKenzie-Zemlak Pharm,PHARMACY,INSTITUTION
+352,Fritsch-Hauck Pharmaceutical Ltd,PHARMACY,RETAIL
+353,"Bernier, Murphy and Rau Pharma Plc",HOSPITAL,GOVERNMENT
+354,Parisian Ltd Pharmacy,HOSPITAL,PRIVATE
+355,Beier PLC,PHARMACY,RETAIL
+356,Wehner-Stehr,PHARMACY,INSTITUTION
+357,Barrows-Kohler Pharm,HOSPITAL,PRIVATE
+358,McDermott Group Pharmaceutical Ltd,PHARMACY,INSTITUTION
+359,"Hansen, Fadel and Schroeder Pharma Plc",PHARMACY,INSTITUTION
+360,Zemlak Group Pharmacy,HOSPITAL,PRIVATE
+361,Spencer-Jerde Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+362,Kutch-Marks Pharmaceutical Limited,HOSPITAL,PRIVATE
+363,"Nitzsche, Effertz and Maggio Pharmaceutical Limited",PHARMACY,RETAIL
+364,"Blanda, Stehr and Gleason Pharma Plc",HOSPITAL,PRIVATE
+365,Koss-Beier Pharmacy,HOSPITAL,GOVERNMENT
+366,"Towne, Cummerata and Blanda Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+367,Rohan and Sons Pharmaceutical Limited,PHARMACY,INSTITUTION
+368,Stanton-Cole Pharmacy,PHARMACY,INSTITUTION
+369,Botsford and Sons,HOSPITAL,PRIVATE
+370,Crona PLC Pharmacy,HOSPITAL,GOVERNMENT
+371,"Leuschke, Waters and Schowalter Pharmacy",HOSPITAL,GOVERNMENT
+372,"Prohaska, Bogisich and Gutkowski Pharm",HOSPITAL,PRIVATE
+373,"Erdman, Senger and Oberbrunner Pharmacy",PHARMACY,RETAIL
+374,Dach Ltd Pharma Plc,HOSPITAL,PRIVATE
+375,Funk PLC Pharma Plc,PHARMACY,INSTITUTION
+376,Kertzmann-Ward Pharmaceutical Limited,PHARMACY,RETAIL
+377,Herman-Koss Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+378,Armstrong Inc Pharm,HOSPITAL,GOVERNMENT
+379,Barton Ltd Pharm,PHARMACY,INSTITUTION
+380,Miller-Satterfield Pharm,PHARMACY,INSTITUTION
+381,Haley PLC Pharmacy,PHARMACY,RETAIL
+382,Moore PLC Pharm,HOSPITAL,GOVERNMENT
+383,"Pfannerstill, Upton and Balistreri Pharmacy",HOSPITAL,GOVERNMENT
+384,Cassin PLC Pharmaceutical Limited,PHARMACY,RETAIL
+385,Crona Group,HOSPITAL,GOVERNMENT
+386,Stehr-Champlin Pharmacy,PHARMACY,RETAIL
+387,Rowe PLC Pharm,PHARMACY,RETAIL
+388,Heller-Abernathy Pharma Plc,PHARMACY,RETAIL
+389,Monahan Ltd Pharmaceutical Ltd,PHARMACY,RETAIL
+390,Walsh-Brown Pharma Plc,PHARMACY,RETAIL
+391,Schaefer LLC Pharma Plc,PHARMACY,INSTITUTION
+392,Kris LLC Pharm,PHARMACY,INSTITUTION
+393,"Hirthe, Williamson and Macejkovic",PHARMACY,RETAIL
+394,"Paucek, Keeling and Bruen Pharmaceutical Limited",PHARMACY,RETAIL
+395,"Fritsch, Hodkiewicz and Sipes Pharma Plc",HOSPITAL,GOVERNMENT
+396,Schimmel-Waelchi Pharma Plc,PHARMACY,INSTITUTION
+397,"Runolfsson, Swaniawski and Jaskolski Pharmaceutical Limited",PHARMACY,INSTITUTION
+398,"Denesik, Walter and Beatty Pharmacy",HOSPITAL,PRIVATE
+399,Kozey Ltd Pharma Plc,PHARMACY,INSTITUTION
+400,Lemke Ltd Pharmaceutical Limited,HOSPITAL,PRIVATE
+401,"Moen, Murazik and Smith Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+402,Mann-Waelchi Pharma Plc,HOSPITAL,PRIVATE
+403,"Block, Thiel and Kuphal Pharm",HOSPITAL,GOVERNMENT
+404,Predovic LLC Pharmaceutical Limited,PHARMACY,INSTITUTION
+405,Goldner-Tillman Pharm,HOSPITAL,GOVERNMENT
+406,Buckridge Inc Pharm,HOSPITAL,GOVERNMENT
+407,"Gerhold, Mills and Effertz Pharma Plc",HOSPITAL,PRIVATE
+408,Kihn Group,PHARMACY,INSTITUTION
+409,Hill Ltd Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+410,Dach Ltd Pharm,PHARMACY,RETAIL
+411,Pfannerstill Group Pharmaceutical Limited,PHARMACY,RETAIL
+412,Medhurst-Beer Pharm,PHARMACY,INSTITUTION
+413,Terry-Kub Pharmaceutical Ltd,PHARMACY,RETAIL
+414,Ondricka-Waters Pharmaceutical Ltd,PHARMACY,INSTITUTION
+415,Franecki Inc Pharma Plc,PHARMACY,RETAIL
+416,Reinger Group Pharmaceutical Limited,PHARMACY,INSTITUTION
+417,Pfeffer-Kirlin Pharmacy,PHARMACY,INSTITUTION
+418,"Harris, Daugherty and Okuneva Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+419,Kreiger Inc,PHARMACY,RETAIL
+420,Reichel Inc Pharm,HOSPITAL,PRIVATE
+421,"Wisozk, Brekke and Bartoletti Pharmacy",PHARMACY,INSTITUTION
+422,Fritsch LLC Pharm,HOSPITAL,GOVERNMENT
+423,Barrows-Kohler Pharma Plc,PHARMACY,RETAIL
+424,Runte-Marquardt Pharmacy,PHARMACY,RETAIL
+425,Lemke Ltd Pharma Plc,PHARMACY,RETAIL
+426,Buckridge-Davis Pharmaceutical Limited,HOSPITAL,PRIVATE
+427,Jakubowski Inc Pharmacy,PHARMACY,INSTITUTION
+428,Fahey-Prosacco Pharmacy,HOSPITAL,GOVERNMENT
+429,Fritsch-Hauck Pharm,HOSPITAL,GOVERNMENT
+430,Leannon-West,HOSPITAL,PRIVATE
+431,Streich PLC Pharm,HOSPITAL,PRIVATE
+432,Cassin PLC Pharma Plc,PHARMACY,RETAIL
+433,"Koelpin, Luettgen and Abernathy Pharmaceutical Ltd",HOSPITAL,PRIVATE
+434,Raynor LLC Pharm,PHARMACY,RETAIL
+435,"Hirthe, Williamson and Macejkovic Pharmacy",HOSPITAL,GOVERNMENT
+436,D'Amore and Sons Pharmacy,HOSPITAL,GOVERNMENT
+437,"Kirlin, Hamill and Dickinson Pharma Plc",PHARMACY,RETAIL
+438,Crist Inc Pharma Plc,PHARMACY,RETAIL
+439,"Schinner, Gaylord and Treutel Pharmaceutical Limited",HOSPITAL,PRIVATE
+440,Denesik-Hintz Pharma Plc,PHARMACY,INSTITUTION
+441,Gottlieb-Koss Pharm,PHARMACY,INSTITUTION
+442,Feest-Roob Pharmaceutical Limited,PHARMACY,INSTITUTION
+443,Rogahn-Klein Pharm,HOSPITAL,PRIVATE
+444,Runolfsson-Powlowski Pharmacy,HOSPITAL,GOVERNMENT
+445,"Kertzmann, Quitzon and Harris Pharmaceutical Limited",PHARMACY,RETAIL
+446,Koch-Osinski Pharmaceutical Ltd,HOSPITAL,PRIVATE
+447,Cartwright-Fay,HOSPITAL,GOVERNMENT
+448,Rutherford and Sons Pharm,HOSPITAL,GOVERNMENT
+449,"Johns, Mueller and Nitzsche Pharma Plc",PHARMACY,INSTITUTION
+450,Murray PLC,PHARMACY,RETAIL
+451,"Moen, Murazik and Smith Pharm",HOSPITAL,GOVERNMENT
+452,Yundt-Crona Pharm,HOSPITAL,GOVERNMENT
+453,Lockman Ltd Pharma Plc,HOSPITAL,GOVERNMENT
+454,"Wuckert, Kreiger and Howell Pharma Plc",HOSPITAL,GOVERNMENT
+455,Balistreri Group Pharm,HOSPITAL,GOVERNMENT
+456,"Hammes, Bashirian and Pacocha",PHARMACY,INSTITUTION
+457,Schmitt LLC Pharma Plc,PHARMACY,INSTITUTION
+458,Doyle-Tillman Pharmaceutical Limited,PHARMACY,INSTITUTION
+459,"Wuckert, Kreiger and Howell",HOSPITAL,PRIVATE
+460,Koss Ltd Pharma Plc,PHARMACY,RETAIL
+461,Kozey-Emmerich,HOSPITAL,GOVERNMENT
+462,Heidenreich Group Pharm,HOSPITAL,GOVERNMENT
+463,"Armstrong, Medhurst and Bogisich Pharmaceutical Ltd",HOSPITAL,PRIVATE
+464,Pfannerstill Group,HOSPITAL,PRIVATE
+465,"Kuphal, D'Amore and Bode Pharm",HOSPITAL,GOVERNMENT
+466,Weber Ltd Pharmaceutical Ltd,HOSPITAL,PRIVATE
+467,VonRueden-Adams Pharm,PHARMACY,RETAIL
+468,Kunze PLC Pharma Plc,HOSPITAL,GOVERNMENT
+469,"Langworth, Olson and Satterfield Pharm",HOSPITAL,PRIVATE
+470,"Brakus, Rempel and Harber Pharmacy",HOSPITAL,PRIVATE
+471,"Casper, Hyatt and Jakubowski Pharmacy",HOSPITAL,GOVERNMENT
+472,Buckridge-Strosin Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+473,Runolfsson-Halvorson Pharm,PHARMACY,RETAIL
+474,"Kertzmann, Quitzon and Harris",HOSPITAL,GOVERNMENT
+475,"Denesik, Walter and Beatty",PHARMACY,INSTITUTION
+476,Schuppe Inc,PHARMACY,RETAIL
+477,Okuneva-Corkery Pharm,HOSPITAL,GOVERNMENT
+478,Graham and Sons Pharm,HOSPITAL,GOVERNMENT
+479,Pfeffer-Hodkiewicz Pharm,PHARMACY,RETAIL
+480,"Parker, Green and Emmerich Pharma Plc",PHARMACY,RETAIL
+481,Collins-Schmidt Pharmaceutical Limited,PHARMACY,INSTITUTION
+482,"Reynolds, Jast and Mante Pharm",HOSPITAL,GOVERNMENT
+483,Schimmel-Waelchi Pharmaceutical Limited,PHARMACY,INSTITUTION
+484,"Steuber, Hills and Botsford",PHARMACY,INSTITUTION
+485,Bayer LLC Pharm,HOSPITAL,GOVERNMENT
+486,Funk and Sons Pharmacy,PHARMACY,RETAIL
+487,Homenick-Larson Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+488,Mraz Group Pharma Plc,HOSPITAL,PRIVATE
+489,Ondricka Ltd Pharmaceutical Ltd,PHARMACY,INSTITUTION
+490,Daugherty-Rempel Pharmaceutical Limited,HOSPITAL,PRIVATE
+491,"Kub, Von and Herzog Pharmaceutical Ltd",PHARMACY,INSTITUTION
+492,"Funk, Ratke and Heaney Pharma Plc",HOSPITAL,GOVERNMENT
+493,Hermiston LLC Pharm,PHARMACY,RETAIL
+494,Konopelski-Blick,HOSPITAL,GOVERNMENT
+495,"Beer, Kohler and Beatty",HOSPITAL,GOVERNMENT
+496,"Will, McGlynn and Fritsch Pharmaceutical Ltd",PHARMACY,RETAIL
+497,Heller-Abernathy Pharmaceutical Limited,HOSPITAL,PRIVATE
+498,"Kuphal, D'Amore and Bode Pharmacy",HOSPITAL,GOVERNMENT
+499,"Balistreri, Torp and Gulgowski",HOSPITAL,PRIVATE
+500,Tillman Group Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+501,"Rosenbaum, Klein and Herzog Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+502,Jacobs-Jones Pharma Plc,PHARMACY,RETAIL
+503,"Armstrong, Medhurst and Bogisich Pharmacy",HOSPITAL,GOVERNMENT
+504,"Rosenbaum, Klein and Herzog Pharma Plc",HOSPITAL,GOVERNMENT
+505,Leffler-Russel Pharmaceutical Ltd,PHARMACY,RETAIL
+506,"Beahan, Littel and Ondricka",PHARMACY,INSTITUTION
+507,Streich PLC,PHARMACY,RETAIL
+508,Kreiger Inc Pharm,HOSPITAL,GOVERNMENT
+509,"Gleichner, Bahringer and Morar Pharmacy",HOSPITAL,PRIVATE
+510,"Zieme, Doyle and Kunze Pharmacy",PHARMACY,RETAIL
+511,Crist Inc Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+512,Abernathy and Sons Pharmaceutical Limited,HOSPITAL,PRIVATE
+513,Sauer-Herzog Pharmaceutical Limited,PHARMACY,RETAIL
+514,Feest PLC Pharmaceutical Ltd,HOSPITAL,PRIVATE
+515,McCullough LLC Pharmaceutical Ltd,PHARMACY,RETAIL
+516,"Sanford, Franecki and Greenholt Pharma Plc",HOSPITAL,GOVERNMENT
+517,Koss-Beier Pharmaceutical Limited,PHARMACY,INSTITUTION
+518,Crist Ltd Pharma Plc,HOSPITAL,GOVERNMENT
+519,Powlowski-Buckridge Pharmacy,PHARMACY,RETAIL
+520,Nader-Borer Pharm,HOSPITAL,PRIVATE
+521,Bayer LLC,HOSPITAL,PRIVATE
+522,Weber Ltd Pharmacy,PHARMACY,INSTITUTION
+523,Fahey-Flatley,HOSPITAL,GOVERNMENT
+524,"Yundt, Leuschke and Ward Pharma Plc",PHARMACY,RETAIL
+525,"Kuphal, Herzog and Purdy",HOSPITAL,GOVERNMENT
+526,Tillman Group Pharma Plc,HOSPITAL,GOVERNMENT
+527,Mills Inc Pharmacy,PHARMACY,RETAIL
+528,Gottlieb-Koss Pharmacy,HOSPITAL,PRIVATE
+529,Rohan Inc Pharm,HOSPITAL,PRIVATE
+530,Corkery-Kovacek Pharma Plc,PHARMACY,INSTITUTION
+531,Steuber Ltd Pharmaceutical Limited,PHARMACY,INSTITUTION
+532,Hill-Daniel,HOSPITAL,GOVERNMENT
+533,"Cormier, Dietrich and Zulauf Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+534,"Blick, Pacocha and Schowalter Pharmaceutical Limited",HOSPITAL,PRIVATE
+535,"Steuber, Skiles and Kilback Pharmacy",PHARMACY,INSTITUTION
+536,Hoeger Ltd Pharm,PHARMACY,RETAIL
+537,Mante-Grady Pharmaceutical Ltd,PHARMACY,INSTITUTION
+538,Trantow LLC Pharmacy,HOSPITAL,PRIVATE
+539,Mante-Grady Pharma Plc,HOSPITAL,PRIVATE
+540,Huel Inc Pharm,PHARMACY,RETAIL
+541,"Wisozk, Brekke and Bartoletti",HOSPITAL,GOVERNMENT
+542,Huels-Klein Pharmaceutical Ltd,PHARMACY,RETAIL
+543,Jakubowski Inc Pharma Plc,HOSPITAL,GOVERNMENT
+544,"Wunsch, Mills and Walter Pharm",PHARMACY,RETAIL
+545,"Hahn, Rutherford and Gislason Pharm",PHARMACY,RETAIL
+546,Leuschke PLC Pharmaceutical Ltd,PHARMACY,INSTITUTION
+547,Hartmann-Wolf Pharmaceutical Limited,HOSPITAL,PRIVATE
+548,"Bogan, Jacobs and Kris Pharmaceutical Ltd",HOSPITAL,GOVERNMENT
+549,Legros-Runte Pharmaceutical Limited,HOSPITAL,PRIVATE
+550,Pfeffer-Hodkiewicz,HOSPITAL,PRIVATE
+551,"Wunsch, Mills and Walter Pharmaceutical Limited",PHARMACY,RETAIL
+552,Gulgowski-Vandervort Pharm,HOSPITAL,PRIVATE
+553,Mraz-Kutch Pharma Plc,PHARMACY,RETAIL
+554,Mills Inc Pharmaceutical Ltd,HOSPITAL,PRIVATE
+555,Block-Romaguera,PHARMACY,INSTITUTION
+556,Breitenberg-Kuhn,PHARMACY,INSTITUTION
+557,Bartoletti-Altenwerth Pharm,HOSPITAL,PRIVATE
+558,Hane Ltd Pharmaceutical Ltd,HOSPITAL,PRIVATE
+559,Mayert-Weber Pharmaceutical Ltd,PHARMACY,INSTITUTION
+560,Powlowski-Buckridge,HOSPITAL,GOVERNMENT
+561,Balistreri Group Pharmacy,PHARMACY,INSTITUTION
+562,"Wintheiser, Breitenberg and Gottlieb",HOSPITAL,PRIVATE
+563,Jacobs-Jones Pharmaceutical Ltd,PHARMACY,INSTITUTION
+564,Feest-Kshlerin,HOSPITAL,GOVERNMENT
+565,West Group Pharm,PHARMACY,INSTITUTION
+566,"Kshlerin, Ryan and Leuschke",PHARMACY,INSTITUTION
+567,Senger-Kirlin Pharma Plc,HOSPITAL,GOVERNMENT
+568,Funk and Sons Pharm,PHARMACY,INSTITUTION
+569,"Hills, Stroman and Ernser",PHARMACY,RETAIL
+570,Predovic LLC Pharmaceutical Ltd,PHARMACY,INSTITUTION
+571,Mann-Waelchi Pharmacy,HOSPITAL,PRIVATE
+572,Sauer-Herzog Pharmacy,PHARMACY,RETAIL
+573,Kozey-Emmerich Pharmacy,HOSPITAL,PRIVATE
+574,"Yundt, Leuschke and Ward",PHARMACY,INSTITUTION
+575,Waelchi LLC Pharmaceutical Limited,HOSPITAL,PRIVATE
+576,Sipes and Sons Pharma Plc,HOSPITAL,PRIVATE
+577,Terry-Kub Pharma Plc,PHARMACY,RETAIL
+578,Murray PLC Pharma Plc,HOSPITAL,PRIVATE
+579,Veum-Kerluke Pharma Plc,PHARMACY,RETAIL
+580,"Hammes, Bashirian and Pacocha Pharmacy",PHARMACY,INSTITUTION
+581,"Gerhold, Mills and Effertz",HOSPITAL,GOVERNMENT
+582,Mayert-Weber,PHARMACY,RETAIL
+583,"Kub, Von and Herzog Pharmaceutical Limited",HOSPITAL,PRIVATE
+584,McDermott Inc Pharmacy,HOSPITAL,PRIVATE
+585,"Upton, Abernathy and Goodwin Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+586,Lindgren-Simonis Pharmacy,HOSPITAL,GOVERNMENT
+587,Cummings LLC Pharmaceutical Ltd,PHARMACY,RETAIL
+588,Kris LLC Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+589,"Koelpin, Luettgen and Abernathy Pharmacy",HOSPITAL,PRIVATE
+590,Okuneva-Corkery Pharma Plc,PHARMACY,RETAIL
+591,Cartwright-Fay Pharmaceutical Ltd,PHARMACY,RETAIL
+592,"Hills, Stroman and Ernser Pharmaceutical Ltd",PHARMACY,INSTITUTION
+593,Kozey-Schroeder Pharm,HOSPITAL,PRIVATE
+594,"Crist, Wisoky and Nolan Pharm",HOSPITAL,GOVERNMENT
+595,Hill Ltd Pharma Plc,HOSPITAL,GOVERNMENT
+596,Welch-Orn Pharm,HOSPITAL,PRIVATE
+597,Feest-Roob Pharmacy,HOSPITAL,GOVERNMENT
+598,Ritchie-Rodriguez Pharmacy,PHARMACY,RETAIL
+599,"Buckridge, Hand and Hyatt",PHARMACY,INSTITUTION
+600,"Parisian, Hagenes and Skiles Pharm",HOSPITAL,GOVERNMENT
+601,Purdy Ltd Pharm,PHARMACY,RETAIL
+602,"Daniel, Baumbach and Nitzsche Pharmacy",PHARMACY,RETAIL
+603,"Kuphal, Herzog and Purdy Pharmaceutical Limited",PHARMACY,RETAIL
+604,"Buckridge, Dach and Carroll Pharmaceutical Ltd",PHARMACY,RETAIL
+605,"Heathcote, Grant and Witting Pharmaceutical Limited",PHARMACY,INSTITUTION
+606,Romaguera-Fay Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+607,"Wiegand, Jast and Yost Pharmaceutical Ltd",PHARMACY,INSTITUTION
+608,Schaefer Group,PHARMACY,INSTITUTION
+609,"Pfannerstill, Upton and Balistreri Pharm",PHARMACY,INSTITUTION
+610,Kuhic LLC,PHARMACY,RETAIL
+611,Crona PLC Pharmaceutical Ltd,PHARMACY,INSTITUTION
+612,"Blick, Pacocha and Schowalter Pharmacy",HOSPITAL,GOVERNMENT
+613,"Romaguera, Moen and Hagenes Pharm",PHARMACY,RETAIL
+614,McDermott Group Pharmacy,HOSPITAL,PRIVATE
+615,"Parker, Green and Emmerich Pharmacy",HOSPITAL,GOVERNMENT
+616,Will and Sons Pharmacy,HOSPITAL,PRIVATE
+617,Stanton-Cole Pharma Plc,HOSPITAL,PRIVATE
+618,Paucek PLC Pharm,PHARMACY,INSTITUTION
+619,Harris-Conroy Pharmacy,PHARMACY,RETAIL
+620,"Wintheiser, Breitenberg and Gottlieb Pharma Plc",PHARMACY,INSTITUTION
+621,"Kutch, Daniel and Ortiz Pharm",HOSPITAL,PRIVATE
+622,Keeling LLC Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+623,Fritsch LLC Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+624,Herman-Koss Pharmaceutical Ltd,HOSPITAL,PRIVATE
+625,"Block, Thiel and Kuphal Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+626,Rosenbaum-Tromp Pharm,HOSPITAL,GOVERNMENT
+627,Carter-Conn Pharmaceutical Ltd,PHARMACY,INSTITUTION
+628,"Romaguera, Moen and Hagenes Pharmacy",HOSPITAL,GOVERNMENT
+629,Buckridge-Davis Pharmaceutical Ltd,PHARMACY,RETAIL
+630,Osinski-Collins,HOSPITAL,PRIVATE
+631,Koss Ltd Pharmaceutical Ltd,PHARMACY,RETAIL
+632,Reichel Inc,HOSPITAL,GOVERNMENT
+633,Gottlieb-Cruickshank Pharm,PHARMACY,RETAIL
+634,White Inc Pharmacy,HOSPITAL,GOVERNMENT
+635,Paucek PLC,PHARMACY,RETAIL
+636,"Greenholt, Donnelly and O'Reilly Pharmaceutical Ltd",PHARMACY,RETAIL
+637,"Spinka, Schowalter and Conn",PHARMACY,RETAIL
+638,"Nolan, DuBuque and Schultz Pharmacy",PHARMACY,RETAIL
+639,Harris-Conroy Pharm,PHARMACY,RETAIL
+640,"Torphy, Pfeffer and Jakubowski Pharm",PHARMACY,RETAIL
+641,Prohaska-Kuhic Pharmaceutical Limited,HOSPITAL,PRIVATE
+642,Veum and Sons Pharmaceutical Limited,PHARMACY,INSTITUTION
+643,Hoeger Ltd,PHARMACY,RETAIL
+644,"Blanda, Stehr and Gleason Pharmaceutical Ltd",PHARMACY,INSTITUTION
+645,McDermott Inc Pharma Plc,PHARMACY,RETAIL
+646,Armstrong Inc Pharma Plc,PHARMACY,RETAIL
+647,"Koch, Borer and Hagenes Pharmaceutical Ltd",HOSPITAL,PRIVATE
+648,Walter Ltd Pharmaceutical Limited,PHARMACY,INSTITUTION
+649,Hayes-Kilback Pharma Plc,PHARMACY,INSTITUTION
+650,Rohan Inc Pharmaceutical Limited,PHARMACY,RETAIL
+651,Beier PLC Pharm,PHARMACY,INSTITUTION
+652,"Reynolds, Jast and Mante",PHARMACY,RETAIL
+653,Abernathy and Sons,PHARMACY,RETAIL
+654,Wehner-Stehr Pharm,HOSPITAL,GOVERNMENT
+655,Gleason PLC Pharma Plc,PHARMACY,RETAIL
+656,Smith Inc Pharmacy,PHARMACY,INSTITUTION
+657,Vandervort LLC Pharmaceutical Ltd,HOSPITAL,PRIVATE
+658,"Wiegand, Jast and Yost",PHARMACY,INSTITUTION
+659,Parisian Ltd Pharma Plc,HOSPITAL,GOVERNMENT
+660,Walsh-Brown Pharmaceutical Ltd,HOSPITAL,PRIVATE
+661,Kozey Ltd Pharmacy,PHARMACY,RETAIL
+662,Quigley-Heathcote Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+663,Rowe PLC,HOSPITAL,PRIVATE
+664,Nader-Borer Pharmaceutical Limited,HOSPITAL,PRIVATE
+665,Bashirian-Kassulke Pharmacy,HOSPITAL,PRIVATE
+666,Wolff Group,PHARMACY,RETAIL
+667,Hill-Daniel Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+668,"Watsica, Larson and Labadie Pharmaceutical Ltd",HOSPITAL,PRIVATE
+669,Erdman PLC,PHARMACY,RETAIL
+670,"Langworth, Olson and Satterfield Pharmacy",HOSPITAL,GOVERNMENT
+671,Reinger Group Pharma Plc,PHARMACY,INSTITUTION
+672,Monahan Ltd Pharma Plc,PHARMACY,RETAIL
+673,Purdy Ltd,PHARMACY,RETAIL
+674,"Erdman, Senger and Oberbrunner Pharmaceutical Ltd",HOSPITAL,PRIVATE
+675,Cummings LLC,HOSPITAL,GOVERNMENT
+676,Kihn Group Pharm,HOSPITAL,PRIVATE
+677,Leuschke PLC Pharm,HOSPITAL,GOVERNMENT
+678,"Upton, Abernathy and Goodwin Pharm",PHARMACY,RETAIL
+679,Feest-Kshlerin Pharma Plc,HOSPITAL,GOVERNMENT
+680,Gibson-Hill,PHARMACY,RETAIL
+681,"Spinka, Schowalter and Conn Pharma Plc",HOSPITAL,GOVERNMENT
+682,"Leuschke, Waters and Schowalter Pharma Plc",PHARMACY,RETAIL
+683,Fahey-Prosacco Pharmaceutical Limited,PHARMACY,RETAIL
+684,"Casper, Hyatt and Jakubowski Pharmaceutical Ltd",PHARMACY,INSTITUTION
+685,Gerlach PLC Pharmaceutical Ltd,HOSPITAL,PRIVATE
+686,Vandervort LLC Pharm,PHARMACY,RETAIL
+687,Miller-Satterfield Pharmaceutical Limited,PHARMACY,RETAIL
+688,"Torphy, Pfeffer and Jakubowski Pharmaceutical Ltd",PHARMACY,RETAIL
+689,"Haag, Bradtke and Terry Pharm",HOSPITAL,GOVERNMENT
+690,Bosco-Marquardt Pharmaceutical Ltd,HOSPITAL,PRIVATE
+691,Breitenberg-Kuhn Pharma Plc,PHARMACY,RETAIL
+692,"Brakus, Rempel and Harber Pharm",HOSPITAL,PRIVATE
+693,McKenzie-Zemlak Pharma Plc,PHARMACY,INSTITUTION
+694,"Buckridge, Dach and Carroll",PHARMACY,RETAIL
+695,"Funk, Ratke and Heaney",PHARMACY,RETAIL
+696,Crist LLC,PHARMACY,INSTITUTION
+697,Marquardt PLC Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+698,Erdman PLC Pharma Plc,HOSPITAL,PRIVATE
+699,Runolfsson-Halvorson Pharmacy,PHARMACY,INSTITUTION
+700,Goldner-Tillman Pharmacy,PHARMACY,INSTITUTION
+701,Friesen Group Pharm,HOSPITAL,GOVERNMENT
+702,"Corkery, Trantow and Ferry Pharm",HOSPITAL,PRIVATE
+703,Crist LLC Pharma Plc,PHARMACY,RETAIL
+704,Rutherford and Sons Pharmaceutical Ltd,HOSPITAL,PRIVATE
+705,Roob PLC Pharm,HOSPITAL,GOVERNMENT
+706,Bosco-Marquardt Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+707,Botsford PLC,HOSPITAL,GOVERNMENT
+708,Doyle-Tillman Pharm,HOSPITAL,PRIVATE
+709,Smith Inc Pharm,PHARMACY,INSTITUTION
+710,Sauer and Sons Pharmacy,PHARMACY,INSTITUTION
+711,Boyer and Sons,PHARMACY,INSTITUTION
+712,Koch-Osinski Pharmacy,PHARMACY,RETAIL
+713,"Gleichner, Bahringer and Morar Pharmaceutical Limited",PHARMACY,INSTITUTION
+714,Heidenreich Group Pharmacy,PHARMACY,INSTITUTION
+715,White Inc Pharm,PHARMACY,RETAIL
+716,"Heathcote, Kovacek and Parker",PHARMACY,RETAIL
+717,Upton PLC Pharma Plc,HOSPITAL,GOVERNMENT
+718,"Schmitt, Berge and Haley Pharmaceutical Ltd",PHARMACY,INSTITUTION
+719,"Nolan, DuBuque and Schultz",HOSPITAL,PRIVATE
+720,Lesch PLC Pharma Plc,PHARMACY,RETAIL
+721,"Crist, Wisoky and Nolan Pharmaceutical Limited",HOSPITAL,GOVERNMENT
+722,Raynor LLC Pharmaceutical Limited,PHARMACY,RETAIL
+723,Bashirian Group Pharmacy,PHARMACY,INSTITUTION
+724,"Rodriguez, Stokes and Dickens",HOSPITAL,GOVERNMENT
+725,Kling Inc Pharm,PHARMACY,INSTITUTION
+726,"Herman, Rice and Rippin Pharm",PHARMACY,INSTITUTION
+727,Beier PLC Pharma Plc,PHARMACY,INSTITUTION
+728,"Buckridge, Hand and Hyatt Pharmaceutical Ltd",PHARMACY,INSTITUTION
+729,Hartmann-Wolf Pharmacy,PHARMACY,RETAIL
+730,Lockman Ltd Pharm,PHARMACY,RETAIL
+731,Huels-Klein,PHARMACY,RETAIL
+732,Schaefer Group Pharmaceutical Ltd,HOSPITAL,GOVERNMENT
+733,"McClure, Zemlak and Dibbert Pharmacy",HOSPITAL,PRIVATE
+734,Cremin-Zemlak Pharmaceutical Limited,PHARMACY,INSTITUTION
+735,Osinski-Botsford Pharmacy,HOSPITAL,GOVERNMENT
+736,Konopelski-Blick Pharmaceutical Limited,HOSPITAL,GOVERNMENT
+737,Runte-Marquardt Pharm,HOSPITAL,PRIVATE
+738,Schaefer-Rolfson Pharmacy,PHARMACY,INSTITUTION
+739,"Beer, Kohler and Beatty Pharmacy",PHARMACY,RETAIL
+740,Gibson-Hill Pharmaceutical Limited,PHARMACY,INSTITUTION
+741,McCullough LLC Pharmaceutical Limited,PHARMACY,RETAIL
+742,Hermiston LLC Pharmaceutical Ltd,PHARMACY,RETAIL
+743,"Heathcote, Grant and Witting Pharmacy",HOSPITAL,PRIVATE
+744,Kohler-Bednar Pharm,HOSPITAL,GOVERNMENT
+745,Jast-Cruickshank Pharmaceutical Ltd,PHARMACY,INSTITUTION
+746,Schaden-Hirthe,PHARMACY,INSTITUTION
+747,Carter-Conn Pharm,PHARMACY,INSTITUTION
+748,Feest PLC Pharmaceutical Limited,PHARMACY,INSTITUTION
+749,Watsica-Kovacek Pharmaceutical Ltd,PHARMACY,INSTITUTION
+750,Boyer and Sons Pharmaceutical Ltd,HOSPITAL,PRIVATE
+751,"Bogan, Jacobs and Kris Pharmaceutical Limited",PHARMACY,INSTITUTION
